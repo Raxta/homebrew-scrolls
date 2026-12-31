@@ -2,13 +2,13 @@
 
 [English](README.md) · [Формула](Formula/scrolls.rb) · [Scrolls](https://github.com/Raxta/scrolls)
 
-[Scrolls](https://github.com/Raxta/scrolls) — локальный трекер задач и база знаний для разработчиков и ИИ-агентов. Этот Tap собирает [v0.1.1](https://github.com/Raxta/scrolls/releases/tag/v0.1.1) из исходников на Mac с Apple Silicon и в Linux x86_64.
+[Scrolls](https://github.com/Raxta/scrolls) — локальный трекер задач и база знаний для разработчиков и ИИ-агентов. Этот Tap собирает [v0.1.2](https://github.com/Raxta/scrolls/releases/tag/v0.1.2) из исходников на Mac с Apple Silicon и в Linux x86_64.
 
 ## Установка
 
 Используйте актуальный Homebrew и Git. На macOS установите Xcode Command Line Tools. Для сборки Homebrew использует Go 1.27 или новее и Node.js с npm. Во время сборки загружаются модули Go и пакеты npm.
 
-Подключите Tap и прочитайте формулу. Она собирает Scrolls из исходников указанной ревизии без патча. [Подпись выпуска](https://github.com/Raxta/scrolls/blob/3d01f06bf5bee087c5b5d67233911447d9e4441e/docs/release.ru.md) распространяется только на официальные ZIP-архивы.
+Подключите Tap и прочитайте формулу. Она собирает Scrolls из исходников указанной ревизии без патча. [Подпись выпуска](https://github.com/Raxta/scrolls/blob/d4aa474386369b092efeadd4990477bf0b562dff/docs/release.ru.md) распространяется только на официальные ZIP-архивы.
 
 ```sh
 brew tap raxta/scrolls
@@ -31,9 +31,9 @@ scrolls start
 scrolls status
 ```
 
-На скрытые запросы введите два разных случайных токена. Они сохраняются в закрытом профиле в открытом виде. Используйте только локальный адрес. Любой клиент с доступом к порту HTTP может читать данные. Если порт 8080 занят, выполните `scrolls start --listen 127.0.0.1:18081`. Продолжайте с шага 2 [инструкции первого запуска](https://github.com/Raxta/scrolls/blob/3d01f06bf5bee087c5b5d67233911447d9e4441e/docs/first-run.ru.md). Используйте адрес из вывода `status`.
+На скрытые запросы введите два разных случайных токена. Они сохраняются в закрытом профиле в открытом виде. Используйте только локальный адрес. Любой клиент с доступом к порту HTTP может читать данные. Если порт 8080 занят, выполните `scrolls start --listen 127.0.0.1:18081`. Продолжайте с шага 2 [инструкции первого запуска](https://github.com/Raxta/scrolls/blob/d4aa474386369b092efeadd4990477bf0b562dff/docs/first-run.ru.md). Используйте адрес из вывода `status`.
 
-Homebrew создаёт ссылку `bin/scrolls` на `libexec/scrolls`. Оставьте `scrolls.package` рядом с исполняемым файлом, чтобы Scrolls использовал профиль Homebrew. Команда `scrolls start` при первом запуске создаёт профиль или открывает прежний профиль v0.1.0, включая данные, настройки, сохранённые токены и резервные копии.
+Homebrew создаёт ссылку `bin/scrolls` на `libexec/scrolls`. Оставьте `scrolls.package` рядом с исполняемым файлом, чтобы Scrolls использовал профиль Homebrew. Команда `scrolls start` при первом запуске создаёт профиль или открывает прежний профиль Homebrew, включая данные, настройки, сохранённые токены и резервные копии.
 
 | Система | Профиль Homebrew | Профиль ZIP |
 | --- | --- | --- |

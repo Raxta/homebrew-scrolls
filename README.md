@@ -2,13 +2,13 @@
 
 [Русский](README.ru.md) · [Formula](Formula/scrolls.rb) · [Scrolls](https://github.com/Raxta/scrolls)
 
-[Scrolls](https://github.com/Raxta/scrolls) is a local task tracker and knowledge base for developers and AI agents. This tap builds [v0.1.1](https://github.com/Raxta/scrolls/releases/tag/v0.1.1) from source on Apple Silicon Macs and x86_64 Linux.
+[Scrolls](https://github.com/Raxta/scrolls) is a local task tracker and knowledge base for developers and AI agents. This tap builds [v0.1.2](https://github.com/Raxta/scrolls/releases/tag/v0.1.2) from source on Apple Silicon Macs and x86_64 Linux.
 
 ## Install
 
 Use current Homebrew and Git. On macOS, install the Xcode Command Line Tools. Homebrew uses Go 1.27 or later and Node.js with npm to build Scrolls. The build downloads Go modules and npm packages.
 
-Add the tap and review the formula. It builds the pinned Scrolls sources without a patch. The [release signature](https://github.com/Raxta/scrolls/blob/3d01f06bf5bee087c5b5d67233911447d9e4441e/docs/release.md) covers the official ZIP archives only.
+Add the tap and review the formula. It builds the pinned Scrolls sources without a patch. The [release signature](https://github.com/Raxta/scrolls/blob/d4aa474386369b092efeadd4990477bf0b562dff/docs/release.md) covers the official ZIP archives only.
 
 ```sh
 brew tap raxta/scrolls
@@ -31,9 +31,9 @@ scrolls start
 scrolls status
 ```
 
-Supply two different random tokens at the hidden prompts. The private profile stores them in plain text. Keep the server on loopback. Anyone who can reach its HTTP port can read the data. If another service uses port 8080, use `scrolls start --listen 127.0.0.1:18081`. Follow [First ticket](https://github.com/Raxta/scrolls/blob/3d01f06bf5bee087c5b5d67233911447d9e4441e/docs/first-run.md) from step 2 with the address printed by `status`.
+Supply two different random tokens at the hidden prompts. The private profile stores them in plain text. Keep the server on loopback. Anyone who can reach its HTTP port can read the data. If another service uses port 8080, use `scrolls start --listen 127.0.0.1:18081`. Follow [First ticket](https://github.com/Raxta/scrolls/blob/d4aa474386369b092efeadd4990477bf0b562dff/docs/first-run.md) from step 2 with the address printed by `status`.
 
-Homebrew links `bin/scrolls` to `libexec/scrolls`. Keep the `scrolls.package` file beside the executable so Scrolls uses the Homebrew profile. The first `scrolls start` creates that profile or reuses the one from v0.1.0, including data, settings, saved tokens and backups.
+Homebrew links `bin/scrolls` to `libexec/scrolls`. Keep the `scrolls.package` file beside the executable so Scrolls uses the Homebrew profile. The first `scrolls start` creates that profile or reuses your existing Homebrew profile, including data, settings, saved tokens and backups.
 
 | System | Homebrew profile | Existing ZIP profile |
 | --- | --- | --- |

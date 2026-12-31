@@ -1,9 +1,9 @@
 class Scrolls < Formula
   desc "Local task tracker and knowledge base for developers and AI agents"
   homepage "https://github.com/Raxta/scrolls"
-  url "https://github.com/Raxta/scrolls/archive/3d01f06bf5bee087c5b5d67233911447d9e4441e.tar.gz"
-  version "0.1.1"
-  sha256 "9ee1d250f0d36809473490211e5711d5a7f0ef317652b358f95d1b3f7f5376f4"
+  url "https://github.com/Raxta/scrolls/archive/d4aa474386369b092efeadd4990477bf0b562dff.tar.gz"
+  version "0.1.2"
+  sha256 "8e912c76913ba6e9117605116e491c043e607921a836e31fa5d609637c26699f"
   license "MIT"
 
   depends_on "go" => :build
